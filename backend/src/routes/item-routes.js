@@ -9,8 +9,9 @@ import {
 const router = express.Router();
 
 router.get("/", getItems);
-router.post("/", createItem);
 router.put("/:id", updateItem);
 router.delete("/:id", deleteItem);
+
+// TODO: create item route
 
 export default router;
